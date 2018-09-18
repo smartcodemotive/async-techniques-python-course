@@ -20,7 +20,8 @@ def main():
     loop.run_until_complete(final_task)
 
     dt = datetime.datetime.now() - t0
-    print(colorama.Fore.WHITE + "App exiting, total time: {:,.2f} sec.".format(dt.total_seconds()), flush=True)
+    print(colorama.Fore.WHITE + "App exiting, total time: {:,.2f} sec.".format(
+        dt.total_seconds()), flush=True)
 
 
 async def generate_data(num: int, data: asyncio.Queue):
@@ -43,7 +44,8 @@ async def process_data(num: int, data: asyncio.Queue):
         dt = datetime.datetime.now() - t
 
         print(colorama.Fore.CYAN +
-              " +++ Processed value {} after {:,.2f} sec.".format(value, dt.total_seconds()), flush=True)
+              " +++ Processed value {} after {:,.2f} sec.".format(
+                  value, dt.total_seconds()), flush=True)
         await asyncio.sleep(.5)
 
 
