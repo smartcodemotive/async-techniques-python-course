@@ -82,7 +82,6 @@ celerybeat-schedule
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -142,3 +141,5 @@ greeter.c
 math_core.c
 
 .idea/
+config.bat
+node_modules
